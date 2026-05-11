@@ -12,3 +12,4 @@ higgsfield auth login
 
 # 3. Add Higgsfield agent skills
 npx skills add higgsfield-ai/skill
+higgsfield auth login
